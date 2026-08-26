@@ -1,0 +1,31 @@
+{
+  "url": "https://store.epicgames.com/p/red-dead-redemption",
+  "title": "Red Dead Redemption",
+  "developer": "Rockstar Games",
+  "publisher": "Rockstar Games",
+  "releaseDate": "10/29/24",
+  "platform": "Windows",
+  "genres": [
+    "Action-Adventure"
+  ],
+  "features": [
+    "Achievements"
+  ],
+  "playerRating": "4.7",
+  "description": "Red Dead Redemption\n\nRed Dead Redemption and its iconic zombie-horror companion story, Undead Nightmare, can now be enjoyed on PC in stunning detail together in one stellar package. Red Dead Redemption includes new features to bring the game to life on PC, with HDR lighting, native 4K resolution at up to 144hz on supported hardware, monitor support for Ultrawide (21:9) and Super Ultrawide (32:9), adjustable draw distances, shadow quality settings, and more.",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.png",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg",
+    "image-9.jpg",
+    "image-10.jpg"
+  ],
+  "newPrice": "$49.99"
+}

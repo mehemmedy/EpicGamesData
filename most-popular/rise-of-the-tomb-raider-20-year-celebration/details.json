@@ -1,0 +1,34 @@
+{
+  "url": "https://store.epicgames.com/p/rise-of-the-tomb-raider",
+  "title": "Rise of the Tomb Raider: 20 Year Celebration",
+  "developer": "Crystal Dynamics",
+  "publisher": "Crystal Dynamics",
+  "releaseDate": "10/16/16",
+  "platform": "Windows",
+  "genres": [
+    "Action",
+    "Action-Adventure",
+    "Adventure"
+  ],
+  "features": [
+    "Cloud Saves",
+    "Controller Support",
+    "Multiplayer",
+    "Single Player"
+  ],
+  "playerRating": "4.7",
+  "description": "Rise of the Tomb Raider: 20 Year Celebration\n\nRise of the Tomb Raider: 20 Year Celebration includes the base game and Season Pass featuring all-new content. Explore Croft Manor in the new “Blood Ties” story, then defend it against a zombie invasion in “Lara’s Nightmare”.\n\nSurvive extreme conditions with a friend in the new online Co-Op Endurance mode, and brave the new “Extreme Survivor” difficulty. Also features an outfit and weapon inspired by Tomb Raider III, and 5 classic Lara skins. Existing DLC will challenge you to explore a new tomb that houses an ancient terror in Baba Yaga: The Temple of the Witch, and combat waves of infected predators in Cold Darkness Awakened.",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.png",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg"
+  ],
+  "newPrice": "$19.99"
+}

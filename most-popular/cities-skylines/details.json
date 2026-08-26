@@ -1,0 +1,34 @@
+{
+  "url": "https://store.epicgames.com/p/cities-skylines",
+  "title": "Cities: Skylines",
+  "developer": "Colossal Order",
+  "publisher": "Paradox Interactive",
+  "releaseDate": "12/17/20",
+  "platform": "Windows",
+  "genres": [
+    "City Builder",
+    "Simulation"
+  ],
+  "features": [
+    "Achievements",
+    "Cloud Saves",
+    "Single Player"
+  ],
+  "playerRating": "4.7",
+  "description": "Cities: Skylines\nA Modern Take on the Classic City Simulation\n\nCities: Skylines is a modern take on the classic city simulation. The game introduces new game play elements to realize the thrill and hardships of creating and maintaining a real city whilst expanding on some well-established tropes of the city building experience. From the makers of the Cities in Motion franchise, the game boasts a fully realized transport system. It also includes the ability to mod the game to suit your play style as a fine counterbalance to the layered and challenging simulation. You’re only limited by your imagination, so take control and reach for the sky!\n\nMulti-tiered and challenging simulation\n\nConstructing your city from the ground up is easy to learn, but hard to master. Playing as the mayor of your city you’ll be faced with balancing essential requirements such as education, water, electricity, police, fire fighting, healthcare and much more along with your citys real economy system. Citizens within your city react fluidly, with gravitas and with an air of authenticity to a multitude of game play scenarios.\n\nExtensive local traffic simulation\n\nColossal Orders extensive experience developing the Cities in Motion series is fully utilized in fully fleshed out and well-crafted transport systems.\n\nDistricts and Policies\n\nBe more than just an administrator from city hall. Designating parts of your city as a district results in the application of policies which results in you rising to the status of Mayor for your own city.",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.png",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg",
+    "image-9.jpg",
+    "image-10.jpg"
+  ],
+  "newPrice": "$19.99"
+}

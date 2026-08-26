@@ -1,0 +1,33 @@
+{
+  "url": "https://store.epicgames.com/p/star-wars-jedi-survivor",
+  "title": "STAR WARS Jedi: Survivor™",
+  "developer": "Respawn Entertainment",
+  "publisher": "Electronic Arts",
+  "releaseDate": "04/28/23",
+  "platform": "Windows",
+  "genres": [
+    "Action",
+    "Adventure"
+  ],
+  "features": [
+    "Achievements",
+    "Single Player"
+  ],
+  "playerRating": "4.5",
+  "description": "",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.png",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg",
+    "image-9.jpg",
+    "image-10.jpg"
+  ],
+  "newPrice": "$69.99"
+}

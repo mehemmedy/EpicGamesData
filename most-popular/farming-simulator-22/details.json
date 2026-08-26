@@ -1,0 +1,34 @@
+{
+  "url": "https://store.epicgames.com/p/farming-simulator-22",
+  "title": "Farming Simulator 22",
+  "developer": "GIANTS Software",
+  "publisher": "GIANTS Software",
+  "releaseDate": "11/22/21",
+  "platform": "Windows",
+  "genres": [
+    "Simulation"
+  ],
+  "features": [
+    "Cloud Saves",
+    "Co-op",
+    "Multiplayer",
+    "Single Player"
+  ],
+  "playerRating": "4.6",
+  "description": "Farming Simulator 22\n\nTake on the role of a modern farmer and creatively build your farm in three diverse American and European environments. Farming Simulator 22 offers a huge variety of farming operations focusing on agriculture, animal husbandry and forestry - now with the exciting addition of seasonal cycles!\n\nCLAAS XERION SADDLE TRAC Pack:\n\nCLAAS XERION 4200 SADDLE TRAC\n\nKAWECO XERION SADDLE TRAC Tanker\n\nKAWECO XERION SADDLE TRAC Semi-Trailed Tanker\n\nKAWECO OPTI-JECT 800\n\nKAWECO Front-Unit",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.png",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg",
+    "image-9.jpg",
+    "image-10.jpg"
+  ],
+  "newPrice": "$29.99"
+}

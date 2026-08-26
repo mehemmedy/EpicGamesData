@@ -1,0 +1,33 @@
+{
+  "url": "https://store.epicgames.com/p/ark",
+  "title": "ARK: Survival Evolved",
+  "developer": "Studio Wildcard",
+  "publisher": "Snail Games USA",
+  "releaseDate": "06/11/20",
+  "platform": "Windows",
+  "genres": [
+    "Adventure",
+    "RPG",
+    "Survival"
+  ],
+  "features": [
+    "Single Player"
+  ],
+  "playerRating": "4.6",
+  "description": "ARK: Survival Evolved\n\nStranded on the shores of a mysterious island, you must learn to survive. Use your cunning to kill or tame the primeval creatures roaming the land, and encounter other players to survive, dominate... and escape!",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.png",
+    "image-1.png",
+    "image-2.png",
+    "image-3.png",
+    "image-4.jpg",
+    "image-5.png",
+    "image-6.png",
+    "image-7.jpg",
+    "image-8.jpg",
+    "image-9.jpg",
+    "image-10.jpg"
+  ],
+  "newPrice": "$6.69"
+}

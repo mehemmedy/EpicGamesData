@@ -1,0 +1,34 @@
+{
+  "url": "https://store.epicgames.com/p/dead-cells",
+  "title": "Dead Cells",
+  "developer": "Motion Twin",
+  "publisher": "Motion Twin",
+  "releaseDate": "10/22/20",
+  "platform": "Windows",
+  "genres": [
+    "Indie",
+    "Rogue-Lite"
+  ],
+  "features": [
+    "Cloud Saves",
+    "Single Player"
+  ],
+  "playerRating": "4.8",
+  "description": "No checkpoints. Kill, die, learn, repeat.\n\nDead Cells puts you in control of a failed alchemic experiment trying to figure out what's happening on a sprawling, ever-changing and seemingly cursed Island. Immortal but crippled, your last resort is to take over bodies in order to move, explore… and fight.\n\nWhile you may well be immortal, the corpses you possess are not. Each time your host is destroyed, you will be sent back to the dungeon to find yourself a new one and start again...\n\nExperience a Roguevania, mixing an interconnected world, branching paths and unlockable skills with the constant adrenaline-pumping threat of permadeath. No checkpoints. You either vanquish the final boss in one go or you try again. However, you keep some of your progress for successive runs new paths you’ve unlocked, access to new levels, mutations, abilities and weapons.\n\nTough but fair combat, responsive controls, challenging foes, and of course, the emergency panic roll to get you out of trouble make for a visceral and cathartic action game.",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.png",
+    "age.png",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg",
+    "image-9.jpg",
+    "image-10.jpg"
+  ],
+  "newPrice": "$12.99"
+}

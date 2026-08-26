@@ -1,0 +1,39 @@
+{
+  "url": "https://store.epicgames.com/p/sifu--deluxe-edition",
+  "title": "Sifu Digital Deluxe Edition",
+  "developer": "Sloclap",
+  "publisher": "Sloclap",
+  "releaseDate": "02/08/22",
+  "platform": "Windows",
+  "genres": [
+    "Action",
+    "Fighting",
+    "Indie"
+  ],
+  "features": [
+    "Achievements",
+    "Cloud Saves",
+    "Controller Support",
+    "Single Player"
+  ],
+  "playerRating": "4.7",
+  "description": "Sifu Digital Deluxe Edition\nThe Digital Deluxe edition of Sifu includes:\n\nThe base game\n\nThe “Art of Sifu” art book containing pages filled with sharp stylized paintings reminiscent of the culture and lifestyle of Kung Fu\n\nThe original soundtrack marrying traditional Chinese melodies with modern urban elements, composed by Howie Lee\n\nDeluxe outfits to fight your enemies with style. Complete the required challenges in order to unlock them in-game\n\nThe Photo Mode Cinematic Pack giving you access to exclusive new filters & character poses",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.jpg",
+    "age.png",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg",
+    "image-9.jpg",
+    "image-10.jpg"
+  ],
+  "discount": "-75%",
+  "oldPrice": "$25.99",
+  "newPrice": "$6.49"
+}

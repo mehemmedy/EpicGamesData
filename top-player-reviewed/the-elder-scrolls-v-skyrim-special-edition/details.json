@@ -1,0 +1,34 @@
+{
+  "url": "https://store.epicgames.com/p/skyrim",
+  "title": "The Elder Scrolls V: Skyrim Special Edition",
+  "developer": "Bethesda Game Studios",
+  "publisher": "Bethesda Softworks",
+  "releaseDate": "10/28/16",
+  "platform": "Windows",
+  "genres": [
+    "Adventure",
+    "Open World",
+    "RPG"
+  ],
+  "features": [
+    "Cloud Saves",
+    "Single Player"
+  ],
+  "playerRating": "4.8",
+  "description": "The Elder Scrolls V: Skyrim Special Edition\n\nWinner of more than 200 Game of the Year Awards, The Elder Scrolls V: Skyrim Special Edition brings the epic fantasy to life in stunning detail. The Special Edition includes the critically acclaimed game and add-ons with all-new features like remastered art and effects, volumetric god rays, dynamic depth of field, screen-space reflections, and more.\n\nSkyrim Special Edition also brings the power of Bethesda Game Studios Creations to PC and consoles. New quests, environments, characters, dialogue, armor, weapons and more – with Creations, there are no limits to what you can experience.",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.jpg",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg",
+    "image-9.jpg",
+    "image-10.jpg"
+  ],
+  "newPrice": "$24.99"
+}

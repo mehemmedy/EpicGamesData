@@ -1,0 +1,32 @@
+{
+  "url": "https://store.epicgames.com/p/prison-architect",
+  "title": "Prison Architect",
+  "developer": "Double Eleven",
+  "publisher": "Paradox Interactive",
+  "releaseDate": "10/06/15",
+  "platform": "Windows",
+  "genres": [
+    "Simulation",
+    "Strategy"
+  ],
+  "features": [
+    "Single Player"
+  ],
+  "playerRating": "4.6",
+  "description": "Welcome Wardens!\n\nOnly the world’s most ruthless Warden can contain the world’s most ruthless inmates. Design and develop your personalized penitentiary in Prison Architect.\n\nCustomized Confinement\n\nAllocate resources to optimize your compound, but don’t restrict the flow of the crowd lest you encounter a flood, fire, fight, or full-blown riot.\n\nInvest and Innovate\n\nTap federal money with grant applications & direct your funds to combat disease, gang activity, litigation, and more!\n\nManagement and Muscle\n\nEnsure your prison is mostly ethical and safe with top-notch staff including armed guards, psychologists, doctors, lawyers and snitches.\n\nDetention by Design\n\nEach prisoner’s criminal history requires custom treatment programs, labor schedules, and reform workshops.\n\nLockdown Showdown\n\nAttempt a high-stakes escape of your own supermax prison in Escape Mode, or try Online mode to test one of 12,000 player-created prisons. Expand your empire limitlessly in Sandbox mode.",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.png",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg",
+    "image-9.jpg",
+    "image-10.jpg"
+  ],
+  "newPrice": "$19.99"
+}

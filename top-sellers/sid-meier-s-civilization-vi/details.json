@@ -1,0 +1,35 @@
+{
+  "url": "https://store.epicgames.com/p/sid-meiers-civilization-vi",
+  "title": "Sid Meier’s Civilization® VI",
+  "developer": "Firaxis Games",
+  "publisher": "2K",
+  "releaseDate": "05/21/20",
+  "platform": "Windows",
+  "genres": [
+    "Strategy",
+    "Turn-Based",
+    "Turn-Based Strategy"
+  ],
+  "features": [
+    "Competitive",
+    "Multiplayer",
+    "Single Player"
+  ],
+  "playerRating": "4.7",
+  "description": "Sid Meier’s Civilization® VI\n\nCivilization VI offers new ways to interact with your world, expand your empire across the map, advance your culture, and compete against history’s greatest leaders to build a civilization that will stand the test of time.\n\nEXPANSIVE EMPIRES\n\nSee the marvels of your empire spread across the map like never before. Each city spans multiple tiles so you can custom build your cities to take full advantage of the local terrain.\n\nACTIVE RESEARCH\n\nUnlock boosts that speed your civilization’s progress through history. To advance more quickly, use your units to actively explore, develop your environment, and discover new cultures.\n\nDYNAMIC DIPLOMACY\n\nInteractions with other civilizations change over the course of the game, from primitive first interactions where conflict is a fact of life, to late game alliances and negotiations.\n\nCOMBINED ARMS\n\nExpanding on the “one unit per tile” design, support units can now be embedded with other units, like anti-tank support with infantry, or a warrior with settlers. Similar units can also be combined to form powerful “Corps” units.\n\nENHANCED MULTIPLAYER\n\nIn addition to traditional multiplayer modes, cooperate and compete with your friends in a wide variety of situations all designed to be easily completed in a single session.\n\nA CIV FOR ALL PLAYERS\n\nCivilization VI provides veteran players new ways to build and tune their civilization for the greatest chance of success. New tutorial systems introduce new players to the underlying concepts so they can easily get started.",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.png",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg",
+    "image-9.jpg",
+    "image-10.jpg"
+  ],
+  "newPrice": "$29.99"
+}

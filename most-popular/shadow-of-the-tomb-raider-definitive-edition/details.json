@@ -1,0 +1,31 @@
+{
+  "url": "https://store.epicgames.com/p/shadow-of-the-tomb-raider",
+  "title": "Shadow of the Tomb Raider: Definitive Edition",
+  "developer": "Eidos-Montréal, Crystal Dynamics, Nixxes Software",
+  "publisher": "Crystal Dynamics",
+  "releaseDate": "09/14/18",
+  "platform": "Windows",
+  "genres": [
+    "Action",
+    "Adventure"
+  ],
+  "features": [
+    "Controller Support",
+    "Single Player"
+  ],
+  "playerRating": "4.6",
+  "description": "As Lara Croft races to save the world from a Maya apocalypse, she must become the Tomb Raider she is destined to be.\n\nIn Shadow of the Tomb Raider Definitive Edition experience the final chapter of Lara’s origin as she is forged into the Tomb Raider she is destined to be. Combining the base game, all seven DLC challenge tombs, as well as all downloadable weapons, outfits, and skills, Shadow of the Tomb Raider Definitive Edition is the ultimate way to experience Lara’s defining moment.",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.png",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg"
+  ],
+  "newPrice": "$29.99"
+}

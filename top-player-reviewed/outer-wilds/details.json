@@ -1,0 +1,34 @@
+{
+  "url": "https://store.epicgames.com/p/outerwilds",
+  "title": "Outer Wilds",
+  "developer": "Mobius Digital",
+  "publisher": "Annapurna Interactive",
+  "releaseDate": "05/28/19",
+  "platform": "Windows",
+  "genres": [
+    "Exploration",
+    "Narration"
+  ],
+  "features": [
+    "Cloud Saves",
+    "Controller Support",
+    "Single Player"
+  ],
+  "playerRating": "4.9",
+  "description": "Welcome to the Space Program!\n\nYou're the newest recruit of Outer Wilds Ventures, a fledgling space program searching for answers in a strange, constantly evolving solar system.\n\nMysteries of the Solar System...\n\nWhat lurks in the heart of the ominous Dark Bramble? Who built the alien ruins on the Moon? Can the endless time loop be stopped? Answers await you in the most dangerous reaches of space.\n\nA World That Changes Over Time\n\nThe planets of Outer Wilds are packed with hidden locations that change with the passage of time. Visit an underground city before it's swallowed by sand, or explore the surface of a planet as it crumbles beneath your feet. Every secret is guarded by hazardous environments and natural catastrophes.\n\nGrab Your Intergalactic Hiking Gear!\n\nStrap on your hiking boots, check your oxygen levels, and get ready to venture into space. Use a variety of unique gadgets to probe your surroundings, track down mysterious signals, decipher ancient alien writing, and roast the perfect marshmallow.",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.png",
+    "age.png",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg",
+    "image-9.jpg"
+  ],
+  "newPrice": "$13.49"
+}

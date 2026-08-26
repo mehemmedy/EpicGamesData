@@ -1,0 +1,35 @@
+{
+  "url": "https://store.epicgames.com/en-US/p/battlefield-2042",
+  "title": "Battlefield™ 2042",
+  "developer": "DICE",
+  "publisher": "Electronic Arts",
+  "releaseDate": "11/19/21",
+  "platform": "Windows",
+  "genres": [
+    "First Person",
+    "Shooter"
+  ],
+  "features": [
+    "Achievements",
+    "Multiplayer"
+  ],
+  "playerRating": "N/A",
+  "description": "BATTLEFIELD HAZARD ZONE\n\nA tense, squad-focused survival experience, Battlefield Hazard Zone combines edge-of-your-seat gameplay with the best of the Battlefield sandbox. Inserted as a four-member squad, you must locate and retrieve critical Data Drives, while competing against opposing squads. Every bullet, every skirmish, and every decision counts.\n\nThis game includes optional in-game purchases of virtual currency that can be used to acquire virtual in-game items.",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.jpg",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg",
+    "image-9.jpg",
+    "image-10.jpg"
+  ],
+  "discount": "-95%",
+  "oldPrice": "$59.99",
+  "newPrice": "$2.99"
+}

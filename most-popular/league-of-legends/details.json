@@ -1,0 +1,36 @@
+{
+  "url": "https://store.epicgames.com/p/league-of-legends",
+  "title": "League of Legends",
+  "developer": "Riot Games",
+  "publisher": "Riot Games",
+  "releaseDate": "10/27/09",
+  "platform": "Windows",
+  "genres": [
+    "Action",
+    "RPG",
+    "Strategy"
+  ],
+  "features": [
+    "Co-op",
+    "Competitive",
+    "Multiplayer",
+    "Single Player"
+  ],
+  "playerRating": "4.2",
+  "description": "League of Legends\nPLAY FOR FREE, PLAY TO WIN\n\nShowcase your skills in the ultimate 5v5 battle arena that combines team strategy with solo mastery. Pick your role, perfect your build, and fight your way across the map to destroy the enemy Nexus. Always free to play—may the best team win.\n\nCHOOSE YOUR CHAMPION\n\nWith over 150+ champions to choose from, there’s a playstyle for everyone. Sneak in as an assassin, mow ‘em down as a marksman, or shield your teammates as a support. From elegant swordmasters to hulking beasts, pick from a diverse, always-growing roster and play your own way.\n\nSHARPEN YOUR SKILLS\n\nClimb the ranked ladder and prove your mastery in the most competitive Esport in the world. Dive into solo queue, grab a partner, or Flex as a team to face off against similar players and earn your place at the top. The competition’s good—but you’re going to be better.\n\nPLAY WITH FRIENDS\n\nThe taste of victory is sweeter with friends. Assemble your dream team, pick a role, and work together to defeat even the most daunting of foes. Ready for a challenge? Gather your crew for Clash tournaments to crush the competition and earn exclusive rewards.\n\nFRESH GAME MODES\n\nWhether you want to strategize on Summoner’s Rift or unleash mayhem in All Random, All Mid mode, explore all the different ways to play League. With a monthly rotation of unique game modes, you never know when you’ll find a new favorite.\n\nSTYLE ON ‘EM\n\nExpress yourself in a universe of alternate fantasies. Slay in style as a cyberpunk hunter, a celestial guardian, or an intergalactic smuggler. Want to play as a cowboy? A pop star? A literal bee? It’s all up to you. Skins, icons, and other cosmetics are available in the store, or play games to unlock crates for free.",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.png",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg",
+    "image-9.jpg",
+    "image-10.jpg"
+  ],
+  "newPrice": "Free"
+}

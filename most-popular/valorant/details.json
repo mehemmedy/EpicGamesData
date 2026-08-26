@@ -1,0 +1,33 @@
+{
+  "url": "https://store.epicgames.com/p/valorant",
+  "title": "VALORANT",
+  "developer": "Riot Games",
+  "publisher": "Riot Games",
+  "releaseDate": "06/02/20",
+  "platform": "Windows",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "features": [
+    "Competitive",
+    "Multiplayer"
+  ],
+  "playerRating": "4.5",
+  "description": "VALORANT\nDEFY THE LIMITS FOR FREE IN VALORANT\n\nFIGHT AROUND THE WORLD\nBlend your style and experience on a global, competitive stage. Attack and defend your side using sharp gunplay and tactical abilities. And, with one life per-round, you'll have to think faster than your opponent if you want to survive.\n\nCREATIVITY IS YOUR GREATEST WEAPON\nMore than guns and bullets, you’ll choose an Agent armed with adaptive, swift, and lethal abilities that create opportunities to let your gunplay shine. Each map is purpose-built for team strategies, spectacular plays, and clutch moments. Make the plays others will imitate for years to come.",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.png",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg",
+    "image-9.jpg",
+    "image-10.jpg"
+  ],
+  "newPrice": "Free"
+}

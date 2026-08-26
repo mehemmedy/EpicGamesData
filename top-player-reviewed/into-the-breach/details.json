@@ -1,0 +1,32 @@
+{
+  "url": "https://store.epicgames.com/p/into-the-breach",
+  "title": "Into The Breach",
+  "developer": "Subset Games",
+  "publisher": "Subset Games",
+  "releaseDate": "02/27/18",
+  "platform": "Windows",
+  "genres": [
+    "Rogue-Lite",
+    "Strategy",
+    "Turn-Based",
+    "Turn-Based Strategy"
+  ],
+  "features": [
+    "Single Player"
+  ],
+  "playerRating": "4.8",
+  "description": "Into the Breach\n\nDefend the Cities\n\nCivilian buildings power your mechs. Defend them from the Vek and watch your fire!\n\nPerfect Your Strategy\n\nAll enemy attacks are telegraphed in minimalist, turn-based combat. Analyze your opponent's attack and come up with the perfect counter every turn.\n\nBuild the Ultimate Mech\n\nFind powerful new weapons and unique pilots as you battle the Vek infestation across Corporate-Nation islands.\n\nAnother Chance\n\nFailure is not an option. When you are defeated, send help back through time to save another timeline!",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.png",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg"
+  ],
+  "newPrice": "$8.99"
+}

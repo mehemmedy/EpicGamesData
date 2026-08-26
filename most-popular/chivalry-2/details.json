@@ -1,0 +1,33 @@
+{
+  "url": "https://store.epicgames.com/p/chivalry-2",
+  "title": "Chivalry 2",
+  "developer": "Torn Banner Studios",
+  "publisher": "Tripwire Interactive",
+  "releaseDate": "06/08/21",
+  "platform": "Windows",
+  "genres": [
+    "Action",
+    "First Person"
+  ],
+  "features": [
+    "Controller Support",
+    "Multiplayer"
+  ],
+  "playerRating": "4.5",
+  "description": "Chivalry 2\nReturn to the ultimate medieval battlefield\n\nChivalry 2 is a multiplayer first person slasher inspired by epic medieval movie battles. Players are thrust into the action of every iconic moment of the era - from clashing swords, to storms of flaming arrows, to sprawling castle sieges and more.\n\nDominate massive, 64-player battlefields. Catapults tear the earth apart as you lay siege to castles, set fire to villages and slaughter filthy peasants in the return of Team Objective maps.",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.png",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg",
+    "image-9.jpg",
+    "image-10.jpg"
+  ],
+  "newPrice": "$20.99"
+}

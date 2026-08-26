@@ -1,0 +1,37 @@
+{
+  "url": "https://store.epicgames.com/p/brotato-ed4097",
+  "title": "Brotato",
+  "developer": "Blobfish Games",
+  "publisher": "Blobfish Games",
+  "releaseDate": "06/23/23",
+  "platform": "Windows",
+  "genres": [
+    "Action",
+    "RPG",
+    "Rogue-Lite"
+  ],
+  "features": [
+    "Cloud Saves",
+    "Controller Support",
+    "Local Multiplayer",
+    "Single Player"
+  ],
+  "playerRating": "4.7",
+  "description": "About the game\n\nA spaceship from Potato World crashes onto an alien planet. The sole survivor: Brotato, the only potato capable of handling 6 weapons at the same time. Waiting to be rescued by his mates, Brotato must survive in this hostile environment.\n\nFeatures\n\nAuto-firing weapons by default with a manual aiming option\n\nFast runs (under 30 minutes)\n\nDozens of characters available to customize your runs (one-handed, crazy, lucky, mage and many more)\n\nHundreds of items and weapons to choose from (flamethrowers, SMGs, rocket launchers or sticks and stones)\n\nSurvive waves lasting 20 to 90 seconds each and kill off as many aliens as you can during that time\n\nCollect materials to gain experience and get items from the shop between waves of enemies\n\nAccessibility options: tweak the health, damage and speed of enemies so the difficulty is right for you",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.png",
+    "age.png",
+    "image-1.png",
+    "image-2.png",
+    "image-3.png",
+    "image-4.png",
+    "image-5.png",
+    "image-6.png",
+    "image-7.png",
+    "image-8.png",
+    "image-9.png",
+    "image-10.png"
+  ],
+  "newPrice": "$3.29"
+}

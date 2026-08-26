@@ -1,0 +1,35 @@
+{
+  "url": "https://store.epicgames.com/p/mortal-kombat-1",
+  "title": "Mortal Kombat 1",
+  "developer": "NetherRealm Studios | QLOC",
+  "publisher": "Warner Bros. Games",
+  "releaseDate": "09/19/23",
+  "platform": "Windows",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fighting"
+  ],
+  "features": [
+    "Achievements",
+    "Multiplayer",
+    "Single Player"
+  ],
+  "playerRating": "4.6",
+  "description": "Mortal Kombat 1\n\nIt’s In Our Blood!\n\nDiscover a reborn Mortal Kombat Universe created by the Fire God Liu Kang. Mortal Kombat 1 ushers in a new era of the iconic franchise with a new fighting system, game modes, and fatalities!",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.png",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg",
+    "image-9.jpg",
+    "image-10.jpg"
+  ],
+  "newPrice": "$39.99"
+}

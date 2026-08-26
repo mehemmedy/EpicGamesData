@@ -1,0 +1,38 @@
+{
+  "url": "https://store.epicgames.com/p/split-fiction",
+  "title": "Split Fiction",
+  "developer": "Hazelight Studios AB",
+  "publisher": "Electronic Arts",
+  "releaseDate": "03/06/25",
+  "platform": "Windows",
+  "genres": [
+    "Action",
+    "Action-Adventure",
+    "Adventure",
+    "Fantasy",
+    "Platformer",
+    "Puzzle"
+  ],
+  "features": [
+    "Co-op",
+    "Controller Support",
+    "Cross Platform"
+  ],
+  "playerRating": "4.9",
+  "description": "Jump into a mind-blowing co-op adventure.\n\nMio and Zoe, contrasting writers, become trapped in their own stories after being hooked up to a machine designed to steal their creative ideas. They must rely on each other to break free, working together to master a variety of abilities and overcome challenges while jumping between sci-fi and fantasy worlds in this unexpected story of friendship.\n\nABOUT HAZELIGHT STUDIOS\n\nCreators of the Game of the Year 2021, It Takes Two, Hazelight is a multiple award-winning independent game development studio based in Stockholm. Founded in 2014 by Josef Fares, film director and creator of the critically acclaimed Brothers: A Tale of Two Sons. Hazelight is committed to pushing the creative boundaries of what is possible in games. In 2018, Hazelight released A Way Out, the first ever co-op adventure, as part of the EAO program.",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.png",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg",
+    "image-9.jpg",
+    "image-10.jpg"
+  ],
+  "newPrice": "$49.99"
+}

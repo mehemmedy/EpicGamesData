@@ -1,0 +1,35 @@
+{
+  "url": "https://store.epicgames.com/en-US/p/sherlock-holmes-the-awakened--deluxe-edition",
+  "title": "Sherlock Holmes The Awakened - Deluxe Edition",
+  "developer": "Frogwares",
+  "publisher": "Frogwares",
+  "releaseDate": "04/11/23",
+  "platform": "Windows",
+  "genres": [
+    "Adventure",
+    "Narration"
+  ],
+  "features": [
+    "Achievements",
+    "Cloud Saves",
+    "Single Player"
+  ],
+  "playerRating": "4.3",
+  "description": "Sherlock Holmes The Awakened - Deluxe Edition\n\nThe Deluxe Edition Includes:\n\nSherlock Holmes The Awakened\n\nThe Whispered Dreams Side Quest Pack\n\nSet of digital wallpapers.\n\nThe Awakened lifts the curtain on how Sherlock and John, mere roommates at the time, became the world-famous crime-solving duo.",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.jpg",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg",
+    "image-9.jpg"
+  ],
+  "discount": "-90%",
+  "oldPrice": "$32.99",
+  "newPrice": "$3.29"
+}

@@ -1,0 +1,35 @@
+{
+  "url": "https://store.epicgames.com/p/slime-rancher",
+  "title": "Slime Rancher",
+  "developer": "Monomi Park",
+  "publisher": "Monomi Park",
+  "releaseDate": "08/01/17",
+  "platform": "Windows",
+  "genres": [
+    "Exploration",
+    "First Person",
+    "Open World"
+  ],
+  "features": [
+    "Controller Support",
+    "Single Player"
+  ],
+  "playerRating": "4.8",
+  "description": "Slime Rancher is a charming, first-person, sandbox experience. Play as Beatrix LeBeau: a plucky, young rancher who sets out for a life a thousand light years away from Earth on the ‘Far, Far Range.\n\nEach day will present new challenges and risky opportunities as you attempt to amass a great fortune in the business of slime ranching. Collect colorful slimes, grow crops, harvest resources, and explore the untamed wilds through the mastery of your all-purpose vacpack.",
+  "saved_images": [
+    "cover.jpg",
+    "cover-2.png",
+    "age.png",
+    "image-1.jpg",
+    "image-2.jpg",
+    "image-3.jpg",
+    "image-4.jpg",
+    "image-5.jpg",
+    "image-6.jpg",
+    "image-7.jpg",
+    "image-8.jpg",
+    "image-9.jpg",
+    "image-10.jpg"
+  ],
+  "newPrice": "$5.99"
+}
