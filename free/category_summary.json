@@ -1,24 +1,21 @@
 [
   {
-  "url": "https://store.epicgames.com/en-US/p/sifu--deluxe-edition",
-  "title": "Sifu Digital Deluxe Edition",
-  "developer": "Sloclap",
-  "publisher": "Sloclap",
-  "releaseDate": "02/08/22",
+  "url": "https://store.epicgames.com/en-US/p/killer-frequency-killer-frequency-deluxe-edition-dbb3af",
+  "title": "Killer Frequency Deluxe Edition",
+  "developer": "Team17",
+  "publisher": "Team17",
+  "releaseDate": "06/01/23",
   "platform": "Windows",
   "genres": [
-    "Action",
-    "Fighting",
-    "Indie"
+    "Adventure",
+    "Puzzle",
+    "Simulation"
   ],
   "features": [
-    "Achievements",
-    "Cloud Saves",
-    "Controller Support",
     "Single Player"
   ],
-  "playerRating": "4.7",
-  "description": "Sifu Digital Deluxe Edition\nThe Digital Deluxe edition of Sifu includes:\n\nThe base game\n\nThe “Art of Sifu” art book containing pages filled with sharp stylized paintings reminiscent of the culture and lifestyle of Kung Fu\n\nThe original soundtrack marrying traditional Chinese melodies with modern urban elements, composed by Howie Lee\n\nDeluxe outfits to fight your enemies with style. Complete the required challenges in order to unlock them in-game\n\nThe Photo Mode Cinematic Pack giving you access to exclusive new filters & character poses",
+  "playerRating": "4.6",
+  "description": "Killer Frequency Deluxe Edition\nKiller Frequency Deluxe Edition\n\nThe year is 1987, and as the clock strikes midnight in small-town Gallows Creek, USA, former big city radio DJ Forrest Nash is live on air in what will turn out to be the graveyard shift of a lifetime...\n\nIn this horror comedy, you must solve puzzles to save callers from being hunted down by a mysterious killer. Where every call is life and death, can you save the inhabitants of Gallows Creek?\n\nThe Killer Frequency Deluxe Edition contains:\n\nKiller Frequency\n\nThe Original Soundtrack",
   "saved_images": [
     "cover.jpg",
     "cover-2.jpg",
@@ -34,7 +31,7 @@
     "image-10.jpg"
   ],
   "discount": "-100%",
-  "oldPrice": "$25.99",
+  "oldPrice": "$17.99",
   "newPrice": "Free"
 },
   {
