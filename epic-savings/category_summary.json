@@ -857,40 +857,6 @@
     "newPrice": "$18.74"
   },
   {
-    "url": "https://store.epicgames.com/en-US/p/unravel-two-6bba8f",
-    "title": "Unravel Two",
-    "developer": "Coldwood Interactive",
-    "publisher": "Electronic Arts",
-    "releaseDate": "06/09/18",
-    "platform": "Windows",
-    "genres": [
-      "Adventure",
-      "Fantasy"
-    ],
-    "features": [
-      "Co-op",
-      "Controller Support",
-      "Single Player"
-    ],
-    "playerRating": "4.6",
-    "description": "Two Yarnys – always!\n\nForm a bond with friends and other players in seamless local co-op. Support each other as you solve tricky trials and seamlessly traverse enchanting worlds together. Or, as a single player, create two Yarnys of your own and unlock special abilities along your adventure.\n\nWorld of wonders\n\nInspired by real Scandinavian locations, navigate beautiful natural landscapes and complex urban environments, seeing it all through the eyes of Yarny. As you progress, watch your world flourish and evolve, opening fresh challenges and spaces to explore.\n\nPlayful problem solving\n\nUncover a variety of ways to play. Jump, slide, swing and run faster than ever to chase the spark that connects you to others as you travel within a world of challenges and adventures.\n\nHeartfelt storytelling\n\nEnter a world where unique emotions manifest into friendly characters, fulfilling relationships and even intimidating monsters. How will you use hope and love to defeat doubt and fear? Connect to an engaging and dramatic story that demonstrates the power of positivity in the face of uncertainty.",
-    "saved_images": [
-      "cover.jpg",
-      "cover-2.png",
-      "image-1.jpg",
-      "image-2.jpg",
-      "image-3.jpg",
-      "image-4.jpg",
-      "image-5.jpg",
-      "image-6.jpg",
-      "image-7.jpg",
-      "image-8.jpg"
-    ],
-    "discount": "-75%",
-    "oldPrice": "$19.99",
-    "newPrice": "$4.99"
-  },
-  {
     "url": "https://store.epicgames.com/en-US/p/sonic-x-shadow-generations--digital-deluxe-edition",
     "title": "SONIC X SHADOW GENERATIONS DIGITAL DELUXE EDITION",
     "developer": "SONIC TEAM",
@@ -953,43 +919,6 @@
     "discount": "-60%",
     "oldPrice": "$24.99",
     "newPrice": "$9.99"
-  },
-  {
-    "url": "https://store.epicgames.com/en-US/p/sifu--deluxe-edition",
-    "title": "Sifu Digital Deluxe Edition",
-    "developer": "Sloclap",
-    "publisher": "Sloclap",
-    "releaseDate": "02/08/22",
-    "platform": "Windows",
-    "genres": [
-      "Action",
-      "Fighting",
-      "Indie"
-    ],
-    "features": [
-      "Achievements",
-      "Cloud Saves",
-      "Controller Support",
-      "Single Player"
-    ],
-    "playerRating": "4.7",
-    "description": "Sifu Digital Deluxe Edition\nThe Digital Deluxe edition of Sifu includes:\n\nThe base game\n\nThe “Art of Sifu” art book containing pages filled with sharp stylized paintings reminiscent of the culture and lifestyle of Kung Fu\n\nThe original soundtrack marrying traditional Chinese melodies with modern urban elements, composed by Howie Lee\n\nDeluxe outfits to fight your enemies with style. Complete the required challenges in order to unlock them in-game\n\nThe Photo Mode Cinematic Pack giving you access to exclusive new filters & character poses",
-    "saved_images": [
-      "cover.jpg",
-      "cover-2.jpg",
-      "image-2.jpg",
-      "image-3.jpg",
-      "image-4.jpg",
-      "image-5.jpg",
-      "image-6.jpg",
-      "image-7.jpg",
-      "image-8.jpg",
-      "image-9.jpg",
-      "image-10.jpg"
-    ],
-    "discount": "-75%",
-    "oldPrice": "$25.99",
-    "newPrice": "$6.49"
   },
   {
     "url": "https://store.epicgames.com/en-US/p/titanfall-2-6231e2",
